@@ -1,0 +1,34 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+body{
+  font-family: sans-serif;
+  background-color:black;
+  color:white;
+  overflow-x: hidden;
+}
+a{
+  text-decoration: none;
+  color: white;
+  
+}
+
+.reveal{
+  opacity: 0;
+  transform: translateY(40px);
+  transform: 1s ease;
+}
+.reveal.active{
+  opacity: 1;
+transform: translateY(0px);
+}
+.footer{
+  background: #090909;
+  padding: 25px;
+  color: #aaa;
+  text-align: center;
+  font-size: 0.9rem;
+}
